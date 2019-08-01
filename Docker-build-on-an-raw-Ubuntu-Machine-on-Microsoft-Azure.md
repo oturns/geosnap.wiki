@@ -24,7 +24,7 @@ Add the user of the image (jovyan) to the 'docker' group: https://techoverflow.n
 
 This step is necessary since otherwise only the repo `works` would appear.
 
-Needs to log out and log in in the Vistual Machine.
+Needs to log out and log in in the Virtual Machine.
 
 ### Step 6:
 
