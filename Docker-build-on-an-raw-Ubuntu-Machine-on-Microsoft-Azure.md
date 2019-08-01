@@ -10,13 +10,17 @@ Navigate inside geosnap directory.
 
 ### Step 3:
 
+```
 sudo apt-get install build-essential
+```
 
 Now you can use the 'make' command.
 
 ### Step 4:
 
+```
 sudo make container
+```
 
 ### Step 5:
 
@@ -28,6 +32,8 @@ Needs to log out and log in in the Virtual Machine.
 
 ### Step 6:
 
+```
 make cli
 python
 import geosnap
+```
