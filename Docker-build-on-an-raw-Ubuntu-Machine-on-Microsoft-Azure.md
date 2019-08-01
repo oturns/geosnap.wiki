@@ -1,6 +1,6 @@
 ### Step 1:
 
-Installed docker with https://phoenixnap.com/kb/how-to-install-docker-on-ubuntu-18-04
+Installed docker following https://phoenixnap.com/kb/how-to-install-docker-on-ubuntu-18-04
 
 ### Step 2:
 
