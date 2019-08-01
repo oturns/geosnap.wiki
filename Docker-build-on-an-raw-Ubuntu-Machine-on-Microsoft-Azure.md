@@ -4,7 +4,9 @@ Installed docker with https://phoenixnap.com/kb/how-to-install-docker-on-ubuntu-
 
 ### Step 2:
 
+```
 git clone https://github.com/spatialucr/geosnap.git
+```
 
 Navigate inside geosnap directory.
 
